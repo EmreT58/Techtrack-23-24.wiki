@@ -64,3 +64,5 @@ Aantal UFC datasets gevonden zoals:
 - https://www.kaggle.com/datasets/martj42/ufc-rankings
 - https://www.kaggle.com/datasets/akouaorsot/ufc-champions-fights/
 
+# Donderdag
+
