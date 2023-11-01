@@ -1,0 +1,8 @@
+# Maandag
+
+# Dinsdag
+
+# Woensdag
+
+# Donderdag
+
