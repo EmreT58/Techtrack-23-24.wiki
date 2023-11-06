@@ -1,0 +1,7 @@
+# Maandag
+Introductie aan D3 library
+
+Verder heb ik ook 2 goede nieuwe datasets gevonden:
+- Static dataset Kaggle - [UFC/MMA Biggest Dataset With Differentials](https://www.kaggle.com/datasets/danmcinerney/mma-differentials-and-elo/data)
+- UFC game API - [UFC Fighters Data API](https://zylalabs.com/api-marketplace/sports/ufc+fighters+data+api/2003#:~:text=Developers%20can%20also%20use%20the,users%20make%20informed%20betting%20decisions.)
+
