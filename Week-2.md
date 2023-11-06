@@ -65,4 +65,7 @@ Aantal UFC datasets gevonden zoals:
 - https://www.kaggle.com/datasets/akouaorsot/ufc-champions-fights/
 
 # Donderdag
+De fysieke werkgroep was vervallen en ging online verder doordat er een code geel storm was
+Deze les hebben we online een korte formulier ingevuld waarin we onze concepten hebben beschreven en vastegesteld en lofi schetsen hebben gemaakt vanons concept.
 
+<img width="515" alt="concept-form-lofi" src="https://github.com/EmreT58/Techtrack-23-24/assets/45204376/f06ae5b3-a18e-447c-9eb0-7f797c3f7f1b">
