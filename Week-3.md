@@ -13,6 +13,7 @@ D3 geinstalleerd op de laptop via de code-editor ter voorbereiding op de eindopd
 
 # Vrijdag
 Les samen met meneer Robert Spier.
+Ik heb deze les veel vragen gesteld over de opzet van sveltekit. Zoals hoe de modules werken, waar de html/css moet, onze vrijheid in het gebruik van id's en classes en etc.
 
 
 
