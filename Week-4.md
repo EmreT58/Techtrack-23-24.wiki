@@ -1,8 +1,8 @@
 # Maandag
-je bent niet hard
+Ik heb deze werkgroep beetje geexperimenteerd met het werken in sveltekit. Een aantal componenten aangemaakt en een HTML/CSS kleine layout opzet gebouwd.
 
 # Woensdag
-je bent niet hard
+Deze werkgroep zijn gastsprekers van rijkswaterstaat langs gekomen en hebben ze verteld over een project waar ze aan hebben gewerkt. Ook hebben ze daarbij een aantal verschillende vormen van datavisualisaties laten zien.
 
 # Vrijdag
 je bent niet hard
