@@ -26,3 +26,16 @@ Hier zijn een aantal datasets die ik heb gecheckt:
 - https://www.kaggle.com/datasets/durgeshrao9993/ufc-fighters-trending-statistics-2022
 - https://www.kaggle.com/datasets/asaniczka/ufc-fighters-statistics
 
+Dit lijkt mij de beste dataset: https://www.kaggle.com/datasets/asaniczka/ufc-fighters-statistics
+Een aantal ideeen hierbij zijn:
+1. Onderzoek hoe de fysieke kenmerken van vechters (zoals lengte, gewicht en reikwijdte) hun vechtprestaties beïnvloeden.
+2. Ontdek welke vechtstijlen effectiever zijn en bekijk hoe precisie bij het slaan de uitkomst van gevechten beïnvloedt.
+3. Vergelijk de takedown-verdediging van verschillende vechters en zoek naar trends in de nauwkeurigheid van takedowns.
+4. Analyseer de precisie en verdediging bij het slaan om vechters met de beste staande speltechnieken te vinden.
+5. Onderzoek de relatie tussen de nauwkeurigheid van takedowns en het vermogen om jezelf te verdedigen tegen takedowns.
+6. Identificeer vechters met hoge percentages pogingen tot overgave en onderzoek hun succes in het uitvoeren van submissions.
+7. Train modellen om gevechtsuitkomsten te voorspellen op basis van statistieken van vechters.
+
+
+
+
