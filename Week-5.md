@@ -11,6 +11,8 @@ Ik heb thuis geprobeerd de radarchart waar ik eerder aan begonnen was aan te pra
 
 # Donderdag
 Vandaag heb ik weer thuisgewerkt een geprobeerd alvast 1 fighter uit te werken. Terwijl ik hiermee bezig was heb ik ook besloten om mijn concept een beetje aan te passen. Me concept was eerst om de site te splitsen door de helft met een fighter links en rechts die allebei hun eigen datavisualisaties hebben voor comparison. Nu ben ik van plan om 2 dropdown menu's te hebben waarmee je 2 fighters kan selecteren. Dit zorgt er vervolgens voor dat alleen die fighters worden gehighlight of weergeven in de enkele charts onder.
+![image](https://github.com/EmreT58/Techtrack-23-24/assets/45204376/b2f81a8f-58c9-4e2e-9765-32bc769d303d)
+
 
 # Vrijdag
 Ik heb samen met de meneer Vincent grotendeels de errors van mijn radarchart opgelost en grotendeels werkend gekregen.
@@ -25,6 +27,10 @@ Waarom Datavisualisatie met Svelte en D3?
 - Kost veel tijd
 
 Hij heeft verteld over de implementatie en inkijk gegeven op de D3 en Sveltekit.
+
+# Zaterdag
+
+# Zondag
 
 
 
