@@ -13,4 +13,19 @@ Ik heb thuis geprobeerd de radarchart waar ik eerder aan begonnen was aan te pra
 Vandaag heb ik weer thuisgewerkt een geprobeerd alvast 1 fighter uit te werken. Terwijl ik hiermee bezig was heb ik ook besloten om mijn concept een beetje aan te passen. Me concept was eerst om de site te splitsen door de helft met een fighter links en rechts die allebei hun eigen datavisualisaties hebben voor comparison. Nu ben ik van plan om 2 dropdown menu's te hebben waarmee je 2 fighters kan selecteren. Dit zorgt er vervolgens voor dat alleen die fighters worden gehighlight of weergeven in de enkele charts onder.
 
 # Vrijdag
+Ik heb samen met de meneer Vincent grotendeels de errors van mijn radarchart opgelost en grotendeels werkend gekregen.
+
+Notities gastspreker: Daniel
+Voorbeelden data art
+
+Waarom Datavisualisatie met Svelte en D3?
+- Veel vrijheid om alles te maken wat je kan bedenken
+- interdisciplinair: Creativiteit, code design, data ,storytelling
+
+- Kost veel tijd
+
+Hij heeft verteld over de implementatie en inkijk gegeven op de D3 en Sveltekit.
+
+
+
 
