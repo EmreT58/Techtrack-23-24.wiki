@@ -1,5 +1,6 @@
 # Maandag
 Ik heb geprobeerd verschillende datavisualisaties te maken maar loop erg vast in het proces.
+Ik heb een beginnetje gemaakt aan een radarchart en een scatterplot.
 
 # Dinsdag
 Werkgroep waarin we met mvr. Laura sync en async hebben behandeld. We hebben ook behandeld hoe tijd wordt behandeld door Javascript.
