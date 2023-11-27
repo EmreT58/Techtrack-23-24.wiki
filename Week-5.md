@@ -29,8 +29,21 @@ Waarom Datavisualisatie met Svelte en D3?
 Hij heeft verteld over de implementatie en inkijk gegeven op de D3 en Sveltekit.
 
 # Zaterdag
+Vandaag heb ik helaas geen tijd gehad om eraan te werken.
 
 # Zondag
+Ik ben de heledag bezig geweest met het debuggen van de fighter selector en de radarchart visualisatie. 
+- Ik heb ervoor gezorgd dat de beide fighters op 1 radarchart worden gevisualiseerd met de kleuren blauw en rood. 
+- Ik heb ervoor gezorgd dat de visualisaties correct worden afgesloten door de laatste stroke door te trekken naar de eerste datapunt.
+- Ik heb een aantal dropdown problemen opgelost een een placeholder toegevoegd.
+- Ik heb ID's toegevoegd aan de dataset zodat ik simpeler een fighter kan selecteren in mijn functies.
+- Ik heb de dropdown en fighterselectie functies ge refactored aan de hand van de toegevoegde ID's in de dataset.
+- Ik heb een beginnetje gemaakt aan een fighterselector componenent, waar de bedoeling van is om een herbruikbare fighterselector component te hebben die de datavisualisaties van alle charts kan updaten.
+- Ik heb een minimalistische en simpele opmaak toegevoegd aan de page.svelte zodat de site er wat netter uit ziet.
+
+Problemen die ik nog heb:
+- Wanneer ik in de eerste dropdown een fighter selecteer die later voorkomt in de lijst dan de fighter die is geselecteerd in de 2de dropdown wisselen de dropdowns van kleur. Dropdown 1; de blauwe fighter ;wordt dan gevisualiseerd door de gekozen fighter in dropdown 2, en dropdown 2 ; de rode fighter ; wordt gevisualiseerd door de fighter die is gekozen in dropdown 1.
+- Ik weet nog niet hoe storing werkt en hoe ik een re usable component kan aanmaken.
 
 
 
