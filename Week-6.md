@@ -3,7 +3,9 @@ Deze werkgroep heb ik samen met meneer Vincent de de de kleuren swap tussen de g
 
 Verder heb ik een store aangemaakt voor die de geselecteerde figters van de dropdowns in de Radarchart component door kan geven aan andere componenten. Om vervolgens de visualisaties daarin ook te updaten. Echter werkte dit niet meteen doordat de de data werdt doorgegeven voordat de chart uberhaupt getekend werd. Hiervoor is er een svelte check toegevoegd (var d3Active = false) en vervolgens in de functie (d3Active = true).
 
-De store update ik in de event listener van de dropdown en roep ik vervolgens en roep ik vervolgens weer aan in de andere scatterplot component met een if functie om de eerste fighter in blauw te highlighten en de tweede fighter in rood te highlihgten.
+De store update ik in de event listener van de dropdown en roep ik vervolgens en roep ik vervolgens weer aan in de andere scatterplot component met een if functie om de eerste fighter in blauw te highlighten en de tweede fighter in rood te highlighten.
+
+Tot slot heb ik na de les nog highlight probleem opgelost van de scatterplot waarbij maar 1 van de highlights tegelijkertijd zichtbaar was doordat de andere weer veranderd werd naar grijs. Nu heb ik dat opgelost maar is er een nieuwe probleem waardoor de als je 2 vechters highlight en vervolgens 2 andere wil proberen, de vorige 2 niet weg gaan.
 
 # Dinsdag
 
