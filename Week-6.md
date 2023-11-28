@@ -16,9 +16,7 @@ To-do list
 - Kleuren selectie duidelijk maken (blue corner / red corner)
 - Ranking, Wins losses barchart toevoegen?
 
-Ik zou ook nog meer optimalisatie en splitsing in componenten willen doen maar deze vallen nu buiten de scope door gebrek aan tijd
-
-
+Ik zou ook nog meer optimalisatie en splitsing in componenten maken ; bijvoorbeeld een fighter selector component ; maar deze vallen nu buiten de scope door gebrek aan tijd.
 
 # Woensdag
 Werkgroep met mevrouw laura:
