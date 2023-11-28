@@ -9,12 +9,24 @@ Tot slot heb ik na de les nog highlight probleem opgelost van de scatterplot waa
 
 # Dinsdag
 
+To-do list
+- Zizzag toeveogen aan scatterplot
+- Tooltip toeveoegen aan radarchart
+- Highlight reset toevoegen voor scatterplot
+- Kleuren selectie duidelijk maken (blue corner / red corner)
+- Ranking, Wins losses barchart toevoegen?
+
+Ik zou ook nog meer optimalisatie en splitsing in componenten willen doen maar deze vallen nu buiten de scope door gebrek aan tijd
+
+
 
 # Woensdag
+Werkgroep met mevrouw laura:
 
 
 # Donderdag
 
+**Deadline 13:00 / 23:00**
 
 # Vrijdag
 Mondelinge toets - oplevering
