@@ -9,7 +9,7 @@ In de les een D3 barchart gemaakt:
 https://codepen.io/EmreT58/pen/gOqgadw
 
 # Woensdag
-D3 geinstalleerd op de laptop via de code-editor ter voorbereiding op de eindopdracht
+Samen met mevrouw Laura D3 geinstalleerd op de laptop via de code-editor ter voorbereiding op de eindopdracht. 
 
 # Vrijdag
 Les samen met meneer Robert Spier.
