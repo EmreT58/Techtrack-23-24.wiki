@@ -1,5 +1,6 @@
 # Maandag
-Vandaag hebben we NodeJS en Sveltekit geinstalleerd en een boilerplate aangemaakt als voorbereiding voor onze eindopdracht.
+## Werkgroep met meneer Danny
+Vandaag hebben we NodeJS en Sveltekit geinstalleerd en een boilerplate aangemaakt ter voorbereiding voor onze eindopdracht.
 
 # Dinsdag
 [Tuesday assignment](https://github.com/EmreT58/Techtrack-23-24/blob/main/week-2/exercises/TUESDAY.md#tuesday-assignment)
