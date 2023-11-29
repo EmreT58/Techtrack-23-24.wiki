@@ -42,6 +42,8 @@ Hiernaast heb ik in de les ook nog geprobeerd om de naam, bijnaam, ranking, figh
 
 Tot slot heb ik een static build gemaakt van me gegevens met de werkende versie en deze online gezet op :https://[timely-gumdrop-23dfc5.netlify.app](https://timely-gumdrop-23dfc5.netlify.app/)/ om te kijken of het uberhaupt werkt. 
 
+***
+
 **Thuis sessie: **
 Thuis ga ik verder nog puntjes op de i zetten voor en vervolgens de final version nog eens online proberen te zetten.
 
@@ -53,9 +55,22 @@ To do:
 - Website live zetten en zip export maken van het project
 - (als ik tijd heb nog de dynamische text in de header component toevoegen)
 
-# Donderdag
+***
+**Einde sessie:**
+- Onnodige bestanden en code verwijderd
+- Mugshots verplaatst met high quality images
+- Nieuwe mugshot images zorgde voor problemen door verschillende groottes, opgelost door static height.
+- Mugshot placeholder gefixt door een 0 value toe te voegen aan de placeholder selection
+- Site enigzins responsive gemaakt voor bruikbaarheid op kleine schermen
+- Radarchart labels altijd zichtbaar gemaakt
+- Radarchart axis labels toegevoegd die subtiel de percentage van de cirkel axis aangeeft
+- Vormgeving aangepast
 
-**Deadline 13:00 / 23:00**
+Final deployment: https://[tranquil-cascaron-0738ad.netlify.app](https://tranquil-cascaron-0738ad.netlify.app/)/
+Ik ga nog tot slot snel mijn gehele wiki na ter controle en vervolgens alles exporteren en inleveren.
+
+# Donderdag
+_**Deadline 13:00**_
 
 # Vrijdag
-Mondelinge toets - oplevering
+_**Mondelinge toets - oplevering**_
