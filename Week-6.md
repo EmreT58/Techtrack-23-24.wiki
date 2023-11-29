@@ -31,8 +31,27 @@ Aantal dingen die me niet lukt:
 - Foto's toevoegen in de site, ze worden niet gedetecteerd, het moet in een public folder maar ik snap het niet.
 
 # Woensdag
-Werkgroep met mevrouw laura:
+**Werkgroep om zelfstandig te werken aan de opdrachten:**
+Met hulp van mevrouw Laura is het me uiteindelijk gelukt om de foto's in svelte te krijgen. Het probleem lag bij dat de images folder niet in de src folder moest maar in de static folder.
 
+Verder heb ik samen met meneer vincent een kleine aanpassing gemaakt aan de X en Y axis van de scatterplot door .nice() toetevoegen ; waardoor er voor de laatste ticks op de axis ook labels zijn toegevoegd.
+
+Ook heb ik met hulp van meneer vincent ook nog eens een functie gemaakt in de header component om dynamisch mugshots van de geselecteerde fighters te weergeven. Dit geeft een beter beeld bij de keuzes en de geselecteerde fighters door de persoon te visualiseren. 
+
+Hiernaast heb ik in de les ook nog geprobeerd om de naam, bijnaam, ranking, fighting stance en wins & losses van de vechter dynamisch te weergeven als tekst naast de mugshot maar dit zorgde voor veel errors dus ben ik terug gegaan naar de werkende versie en heb ik de work-in-progress in een bachkup file gezet om eraan door te werken als ik er tijd voor heb.
+
+Tot slot heb ik een static build gemaakt van me gegevens met de werkende versie en deze online gezet op :https://[timely-gumdrop-23dfc5.netlify.app](https://timely-gumdrop-23dfc5.netlify.app/)/ om te kijken of het uberhaupt werkt. 
+
+**Thuis sessie: **
+Thuis ga ik verder nog puntjes op de i zetten voor en vervolgens de final version nog eens online proberen te zetten.
+
+To do:
+- Workspace opschonen files en code die niet worden gebruikt
+- Verder vormgeven van de website
+- Eventuele optimalisaties
+- Github wiki volledig langs gaan en exporten
+- Website live zetten en zip export maken van het project
+- (als ik tijd heb nog de dynamische text in de header component toevoegen)
 
 # Donderdag
 
