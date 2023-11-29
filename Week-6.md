@@ -70,11 +70,20 @@ Final deployment: https://[tranquil-cascaron-0738ad.netlify.app](https://tranqui
 Ik ga nog tot slot snel mijn gehele wiki na ter controle en vervolgens alles exporteren en inleveren.
 
 # Reflectie
+## Problemen:
 Het liep een beetje stroefjes doordat ik een groot concept concept had maar de ervaring niet had om dat te realiseren. Ook was het niet helemaal _concreet_ wat voor visualisaties ik zou maken omdat dit erg afhankelijk is aan de data die ik heb ; maar die data niet paste bij mijn concept ; waardoor ik erg lang vast liep.
 
+## Back-on-Track:
 Uiteindelijk is het allemaal snel aan de gang gekomen nadat ik ik de scope van mijn concept heb verkleind naar alleen de huidige top 10 pound for pound fighters van de UFC. Dit heb ik gedaan door die 10 fighters hun data te halen uit de enorme dataset die ik heb en daar zijn eigen dataset mee te maken met een aantal kleine aanpassingen.
 
+## Resultaat:
 Tot slot is het allemaal goed gekomen door in mijn vrijetijd zoveel mogelijk progres te maken zodat ik hulp kan vragen bij de dingen waarmee ik vastloop tijdens de werkgroepen. Hierbij hebben de docenten me erg geholpen :)
+
+## Als ik meer tijd had:
+Er zijn een aantal dingen die me niet zijn gelukt door gebrek aan ervaring en tijd, zoals:
+- Een zigzag toevoegen aan de X-axis van de scatterplot tussen de nulpunt and starting value. (Oftewel de sprong van 0 naar 160 cm)
+- Nettere legenda die aanwijst dat de grootte van de bubbels in de scatterplot afhankelijk zijn van de vechter zijn gewicht.
+- Dynamisch informatie toevoegen van de geselecteerde vechter zijn mugshot. Informatie zoals: Naam, bijnaam, ranking, fighting stance, wins, losses en etc.
 
 # Donderdag
 _**Deadline 13:00 - oplevering**_
