@@ -1,5 +1,5 @@
 # Maandag
-Introductie aan D3 library
+Introductie aan de D3 library tijdens de werkgroep
 
 Verder heb ik ook 2 goede nieuwe datasets gevonden:
 - Static dataset Kaggle - [UFC/MMA Biggest Dataset With Differentials](https://www.kaggle.com/datasets/danmcinerney/mma-differentials-and-elo/data)
@@ -9,10 +9,11 @@ In de les een D3 barchart gemaakt:
 https://codepen.io/EmreT58/pen/gOqgadw
 
 # Woensdag
-Samen met mevrouw Laura D3 geinstalleerd op de laptop via de code-editor ter voorbereiding op de eindopdracht. 
+Met hulp van de docent D3 geinstalleerd op me laptop via de code-editor terminal ter voorbereiding op de eindopdracht.
+Daarbuiten niet veel gedaan, vooral meegedaan met de les.
 
 # Vrijdag
-Les samen met meneer Robert Spier.
+## Gastspreker: Robert Spier
 Ik heb deze les veel vragen gesteld over de opzet van sveltekit. Zoals hoe de modules werken, waar de html/css moet, onze vrijheid in het gebruik van id's en classes en etc zodat ik een duidelijker idee heb van de scope van het project.
 
 
