@@ -69,8 +69,16 @@ To do:
 Final deployment: https://[tranquil-cascaron-0738ad.netlify.app](https://tranquil-cascaron-0738ad.netlify.app/)/
 Ik ga nog tot slot snel mijn gehele wiki na ter controle en vervolgens alles exporteren en inleveren.
 
+# Reflectie
+Het liep een beetje stroefjes doordat ik een groot concept concept had maar de ervaring niet had om dat te realiseren. Ook was het niet helemaal _concreet_ wat voor visualisaties ik zou maken omdat dit erg afhankelijk is aan de data die ik heb ; maar die data niet paste bij mijn concept ; waardoor ik erg lang vast liep.
+
+Uiteindelijk is het allemaal snel aan de gang gekomen nadat ik ik de scope van mijn concept heb verkleind naar alleen de huidige top 10 pound for pound fighters van de UFC. Dit heb ik gedaan door die 10 fighters hun data te halen uit de enorme dataset die ik heb en daar zijn eigen dataset mee te maken met een aantal kleine aanpassingen.
+
+Tot slot is het allemaal goed gekomen door in mijn vrijetijd zoveel mogelijk progres te maken zodat ik hulp kan vragen bij de dingen waarmee ik vastloop tijdens de werkgroepen. Hierbij hebben de docenten me erg geholpen :)
+
 # Donderdag
 _**Deadline 13:00 - oplevering**_
 
 # Vrijdag
 _**Mondelinge toets**_
+
