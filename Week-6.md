@@ -70,7 +70,7 @@ Final deployment: https://[tranquil-cascaron-0738ad.netlify.app](https://tranqui
 Ik ga nog tot slot snel mijn gehele wiki na ter controle en vervolgens alles exporteren en inleveren.
 
 # Donderdag
-_**Deadline 13:00**_
+_**Deadline 13:00 - oplevering**_
 
 # Vrijdag
-_**Mondelinge toets - oplevering**_
+_**Mondelinge toets**_
