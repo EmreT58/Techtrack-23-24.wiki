@@ -18,6 +18,18 @@ To-do list
 
 Ik zou ook nog meer optimalisatie en splitsing in componenten maken ; bijvoorbeeld een fighter selector component ; maar deze vallen nu buiten de scope door gebrek aan tijd.
 
+ik heb de scatterplot hihglighting gefixt, een werkende tooltip toegevoegd aan de radarchart en de kleuren selectie iets duidelijker gemaakt bij de dropdown.
+
+Verder heb ik kleine optimalisaties en opschoning gedaan van functies en onnodige bestanden.
+
+Tot slot heb ik een header toegevoegd en de site beter vormgegeven / layout gemaakt voor een duidelijkere storytelling.
+Hiervoor heb ik ook een images map aangemaakt en foto's (mugshots) van de fighters toegevoegd die dynamisch veranderen aan de hand van de gekozen fighters. Deze wil ik vervolgens in de header weergeven samen met naam, ranking, kleur en etc.
+
+Aantal dingen die me niet lukt:
+- zizag toevoegen aan de scatterplot tussen de zero point en de starting value
+- Legenda toevoegen die duidelijk maakt dat de grootte van de cirkels de weight van de fighters aangeeft.
+- Foto's toevoegen in de site, ze worden niet gedetecteerd, het moet in een public folder maar ik snap het niet.
+
 # Woensdag
 Werkgroep met mevrouw laura:
 
